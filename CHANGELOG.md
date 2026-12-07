@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Add missing `#include <algorithm>` for `std::find_if`, which fails to compile
+  with GCC 15 (arduino-esp32 4.0.0)
+
 ## 1.3.1 - 2026-03-26
 
 ### Changed
